@@ -69,24 +69,3 @@ Most projects in the portfolio land on or under budget. Two stand out: Network I
 ## Data Quality Note
 
 Both fact tables load a couple of extra rows beyond the expected count. A leftover note row from the source Excel files is getting pulled in with a blank Project ID. Fix: add a filter step in Power Query to drop rows where Project ID is null.
-
-## Next Steps
-
-- Apply the Power Query null filter fix above
-- Add conditional formatting on the variance table based on Forecast_Variance_%
-- Publish to Power BI Service once a work email is available (current workaround is PDF export and uploading the .pbix directly to GitHub)
-
-## Repo Structure
-
-```
-project-3-it-financials/
-├── data/
-│   ├── Project_Budget.xlsx
-│   ├── Project_Forecast.xlsx
-│   └── Project_Managers.xlsx
-├── dashboard/
-│   └── Project_Budget_to_Forecast.pbix
-├── screenshots/
-│   └── (dashboard page exports)
-└── README.md
-```
