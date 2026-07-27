@@ -65,7 +65,3 @@ Two pivot tables comparing internal labor budget vs. forecast against external/c
 ## Key Insight
 
 Most projects in the portfolio land on or under budget. Two stand out: Network Infrastructure Upgrade is consistently over budget, and Data Center Relocation shows a one-time overrun. This mirrors a real leadership conversation, where most of the portfolio is healthy but a few projects need a closer look.
-
-## Data Quality Note
-
-Both fact tables load a couple of extra rows beyond the expected count. A leftover note row from the source Excel files is getting pulled in with a blank Project ID. Fix: add a filter step in Power Query to drop rows where Project ID is null.
